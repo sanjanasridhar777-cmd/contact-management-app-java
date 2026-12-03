@@ -73,11 +73,13 @@ Refer to [Sample Output](sample-output.txt).
 ## 8. Output and Screenshots
 
 - **Output File:** [View Sample Output](sample-output.txt)
-- **Output Screenshot:** [View Contact Management Screenshot](screenshots/Contact_Output.png)
+- **Output Screenshot:** [View Contact Management Screenshot](Contact_Management_App/Screenshots/Contact_Output.png)
+
+
 
 ### Screenshot Preview
 
-![Contact Management Application Output](screenshots/Contact_Output.png)
+![Contact Management Application Output](Contact_Management_App/Screenshots/Contact_Output.png)
 
 ## 9. Conclusion
 
