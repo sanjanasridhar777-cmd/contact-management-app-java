@@ -1,151 +1,87 @@
-# PROJECT DOCUMENTATION
-## Contact Management Application
+# CONTACT MANAGEMENT APPLICATION
 
-### 1. Introduction
+## 1. Introduction
 
-The Contact Management Application is a simple Java console-based project designed to manage personal contact information.
+The Contact Management Application is a simple Java-based console application. It helps users manage contact information such as names, phone numbers, and email addresses.
 
-It allows users to store and manage names, phone numbers, and email addresses. The application provides different operations through a menu-driven interface.
+## 2. Objective
 
-### 2. Objective
+The main objective is to develop an easy-to-use application that allows users to:
+- Add new contacts.
+- View saved contacts.
+- Search for contacts.
+- Update contact details.
+- Delete contacts.
 
-The main objectives are:
+## 3. Project Description
 
-- To develop a simple contact management system using Java.
-- To add and display contact details.
-- To search for contacts easily.
-- To update existing contact information.
-- To delete unwanted contacts.
-- To understand object-oriented programming concepts.
+This project is developed using Java programming language. It uses an ArrayList to store contact details temporarily while the application is running.
 
-### 3. Project Description
+The application provides a menu-driven interface through which users can perform different operations.
 
-The Contact Management Application is developed using Java.
+## 4. Modules
 
-The application displays a menu with six options:
+### 4.1 Add Contact
+Allows users to enter a name, phone number, and email address.
 
-1. Add Contact
-2. View Contacts
-3. Search Contact
-4. Update Contact
-5. Delete Contact
-6. Exit
+### 4.2 View Contacts
+Displays all contacts stored in the application.
 
-The user selects an option and performs the required operation.
+### 4.3 Search Contact
+Searches for a contact using the person's name.
 
-An ArrayList is used to store contact objects during program execution.
+### 4.4 Update Contact
+Allows users to modify an existing contact's phone number and email address.
 
-### 4. Modules Description
+### 4.5 Delete Contact
+Removes a selected contact from the contact list.
 
-**Module 1: Add Contact**
+### 4.6 Exit
+Closes the application.
 
-- Accepts the contact name.
-- Accepts the phone number.
-- Accepts the email address.
-- Stores the details in an ArrayList.
+## 5. Technologies Used
 
-**Module 2: View Contacts**
-
-- Displays all available contacts.
-- Shows the name, phone number, and email address.
-- Displays a message if no contacts are available.
-
-**Module 3: Search Contact**
-
-- Accepts a name from the user.
-- Searches for the matching contact.
-- Displays the contact details if found.
-
-**Module 4: Update Contact**
-
-- Searches for an existing contact.
-- Allows the user to enter a new phone number and email address.
-- Updates the contact information.
-
-**Module 5: Delete Contact**
-
-- Searches for the contact by name.
-- Removes the matching contact from the ArrayList.
-
-**Module 6: Exit**
-
-- Terminates the application.
-
-### 5. Technologies Used
-
-- Java Programming Language
-- Java Development Kit (JDK)
+- Java
+- Visual Studio Code
+- ArrayList
 - Scanner Class
-- ArrayList Collection
-- Visual Studio Code / IntelliJ IDEA
 
-### 6. Algorithm
+## 6. Algorithm
 
 1. Start the program.
-2. Create an ArrayList to store contacts.
-3. Display the main menu.
-4. Get the user's choice.
-5. If the choice is 1, add a new contact.
-6. If the choice is 2, display all contacts.
-7. If the choice is 3, search for a contact.
-8. If the choice is 4, update contact details.
-9. If the choice is 5, delete a contact.
-10. If the choice is 6, exit the program.
-11. Repeat the menu until the user selects Exit.
-12. Stop the program.
+2. Display the main menu.
+3. Get the user's choice.
+4. Perform the selected operation.
+5. Display the result.
+6. Repeat the menu until the user selects Exit.
+7. Stop the program.
 
-### 7. Sample Output
+## 7. Sample Output
 
-```text
-===== CONTACT MANAGEMENT APP =====
-1. Add Contact
-2. View Contacts
-3. Search Contact
-4. Update Contact
-5. Delete Contact
-6. Exit
+The application displays a menu with six options. Users can add, view, search, update, and delete contact details.
 
-Enter your choice: 1
-Enter Name: Sanjana
-Enter Phone: 9876543210
-Enter Email: sanjana@gmail.com
+Refer to the `sample-output.txt` file for an example execution.
 
-Contact added successfully!
+## 8. Advantages
 
-Enter your choice: 3
-Enter name to search: Sanjana
-
-Contact Found!
-Name: Sanjana
-Phone: 9876543210
-Email: sanjana@gmail.com
-```
-
-### 8. Advantages
-
-- Simple and user-friendly interface.
+- Simple and easy to use.
+- Menu-driven interface.
 - Easy contact management.
-- Supports basic CRUD operations.
-- Uses Java collection handling.
-- Helps beginners understand object-oriented programming.
+- Demonstrates basic Java concepts.
 
-### 9. Limitations
+## 9. Limitations
 
-- Contact information is stored temporarily.
-- Data is lost when the application is closed.
+- Contact details are stored temporarily.
+- Data is lost when the application closes.
 - Contacts are searched using names.
-- The application does not use a database.
 
-### 10. Future Enhancements
+## 10. Future Enhancements
 
-- Add permanent storage using files.
-- Integrate a database such as MySQL.
-- Add a graphical user interface.
-- Validate phone numbers and email addresses.
+- Store contact details permanently using files or a database.
+- Add input validation.
 - Prevent duplicate contacts.
+- Add a graphical user interface.
 
-### 11. Conclusion
+## 11. Conclusion
 
-The Contact Management Application demonstrates how Java can be used to develop a simple contact management system.
-
-The project provides practical knowledge of classes, objects, ArrayList, methods, loops, and conditional statements. It is useful for understanding basic Java application development.
+The Contact Management Application demonstrates the use of Java programming and object-oriented concepts. It provides basic contact management operations and helps beginners understand practical Java application development.
