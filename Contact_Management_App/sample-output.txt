@@ -1,0 +1,22 @@
+===== CONTACT MANAGEMENT APP =====
+1. Add Contact
+2. View Contacts
+3. Search Contact
+4. Update Contact
+5. Delete Contact
+6. Exit
+
+Enter your choice: 1
+Enter Name: Sanjana
+Enter Phone: 9876543210
+Enter Email: sanjana@gmail.com
+
+Contact added successfully!
+
+Enter your choice: 3
+Enter name to search: Sanjana
+
+Contact Found!
+Name: Sanjana
+Phone: 9876543210
+Email: sanjana@gmail.com
