@@ -2,79 +2,65 @@
 
 ## Internship Details
 
-| Details | Information |
+| Detail | Information |
 |---|---|
 | Intern ID | CIS589 |
 | Full Name | Sanjana S |
 | Number of Weeks | 4 Weeks |
 | Project Name | Contact Management Application |
-| Programming Language | Java |
-
----
 
 ## 1. Project Scope
 
-The Contact Management Application is a simple Java-based console application used to store and manage contact information.
-
-It allows users to add, view, search, update, and delete contact details easily. The application uses Java concepts such as classes, objects, ArrayList, methods, loops, and conditional statements.
+The Contact Management Application is a simple Java-based console application used to manage contact details. It allows users to add, view, search, update, and delete contacts easily.
 
 ## 2. Features
 
-- **Add Contact:** Add a new contact with name, phone number, and email.
-- **View Contacts:** Display all saved contacts.
-- **Search Contact:** Search for a contact using their name.
-- **Update Contact:** Modify the phone number and email.
-- **Delete Contact:** Remove an existing contact.
-- **Exit:** Close the application.
+- Add new contacts.
+- View all saved contacts.
+- Search contacts by name.
+- Update existing contact details.
+- Delete contacts.
+- Simple menu-driven interface.
 
 ## 3. Technologies Used
 
 - Programming Language: Java
-- IDE: Visual Studio Code / IntelliJ IDEA
+- IDE: Visual Studio Code
 - Data Structure: ArrayList
 - Input Handling: Scanner
-- Platform: Windows
 
-## 4. Concepts Used
+## 4. Java Concepts Used
 
 - Classes and Objects
-- ArrayList
-- Scanner Class
 - Methods
+- ArrayList
 - Loops
-- Switch Statements
 - Conditional Statements
+- Switch Statement
 
 ## 5. Project Structure
 
 ```text
 Contact_Management_App/
-│
-├── src/
-│   └── ContactManagementApp.java
-│
 ├── docs/
 │   └── PROJECT_DOCUMENTATION.md
-│
 ├── screenshots/
 │   └── Contact_Output.png
-│
+├── src/
+│   └── ContactManagementApp.java
 ├── README.md
 └── sample-output.txt
 ```
 
 ## 6. How to Compile and Run
 
-1. Install Java JDK.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Compile the program:
+Compile the program:
 
 ```bash
 javac src/ContactManagementApp.java
 ```
 
-5. Run the program:
+Run the program:
 
 ```bash
 java -cp src ContactManagementApp
@@ -82,28 +68,7 @@ java -cp src ContactManagementApp
 
 ## 7. Sample Run
 
-```text
-===== CONTACT MANAGEMENT APP =====
-1. Add Contact
-2. View Contacts
-3. Search Contact
-4. Update Contact
-5. Delete Contact
-6. Exit
-
-Enter your choice: 1
-Enter Name: Sanjana
-Enter Phone: 9876543210
-Enter Email: sanjana@gmail.com
-
-Contact added successfully!
-
-Enter your choice: 2
-
-Name: Sanjana
-Phone: 9876543210
-Email: sanjana@gmail.com
-```
+Refer to [Sample Output](sample-output.txt).
 
 ## 8. Output and Screenshots
 
@@ -116,8 +81,4 @@ Email: sanjana@gmail.com
 
 ## 9. Conclusion
 
-The Contact Management Application successfully demonstrates basic contact management operations using Java. It provides a simple menu-driven interface to add, view, search, update, and delete contacts.
-
-This project helped improve my understanding of Java programming, object-oriented concepts, and collection handling.
-
-**Note:** Contact details are stored temporarily in an ArrayList. They are not saved permanently after the application is closed.
+The Contact Management Application demonstrates basic Java programming and object-oriented programming concepts. It provides a simple way to manage contact information through a menu-driven interface.
