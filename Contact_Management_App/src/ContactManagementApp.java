@@ -20,52 +20,43 @@ public class ContactManagementApp {
     static Scanner sc = new Scanner(System.in);
 
     public static void main(String[] args) {
-
         int choice;
 
         do {
-            System.out.println("\n===== CONTACT MANAGEMENT APP =====");
+            System.out.println("\n===== CONTACT MANAGEMENT SYSTEM =====");
             System.out.println("1. Add Contact");
             System.out.println("2. View Contacts");
             System.out.println("3. Search Contact");
             System.out.println("4. Update Contact");
             System.out.println("5. Delete Contact");
             System.out.println("6. Exit");
-
             System.out.print("Enter your choice: ");
+
             choice = sc.nextInt();
             sc.nextLine();
 
             switch (choice) {
-
                 case 1:
                     addContact();
                     break;
-
                 case 2:
                     viewContacts();
                     break;
-
                 case 3:
                     searchContact();
                     break;
-
                 case 4:
                     updateContact();
                     break;
-
                 case 5:
                     deleteContact();
                     break;
-
                 case 6:
-                    System.out.println("Thank you for using Contact Management App!");
+                    System.out.println("Thank you for using Contact Management System!");
                     break;
-
                 default:
                     System.out.println("Invalid choice!");
             }
-
         } while (choice != 6);
     }
 
@@ -80,13 +71,12 @@ public class ContactManagementApp {
         String email = sc.nextLine();
 
         contacts.add(new Contact(name, phone, email));
-
         System.out.println("Contact added successfully!");
     }
 
     static void viewContacts() {
         if (contacts.isEmpty()) {
-            System.out.println("No contacts found!");
+            System.out.println("No contacts found.");
             return;
         }
 
@@ -111,7 +101,7 @@ public class ContactManagementApp {
             }
         }
 
-        System.out.println("Contact not found!");
+        System.out.println("Contact not found.");
     }
 
     static void updateContact() {
@@ -131,21 +121,21 @@ public class ContactManagementApp {
             }
         }
 
-        System.out.println("Contact not found!");
+        System.out.println("Contact not found.");
     }
 
     static void deleteContact() {
         System.out.print("Enter name to delete: ");
         String name = sc.nextLine();
 
-        for (int i = 0; i < contacts.size(); i++) {
-            if (contacts.get(i).name.equalsIgnoreCase(name)) {
-                contacts.remove(i);
+        for (Contact c : contacts) {
+            if (c.name.equalsIgnoreCase(name)) {
+                contacts.remove(c);
                 System.out.println("Contact deleted successfully!");
                 return;
             }
         }
 
-        System.out.println("Contact not found!");
+        System.out.println("Contact not found.");
     }
 }
